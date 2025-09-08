@@ -1,0 +1,50 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+html,body {
+  height: 100%;
+  width: 100%;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+}
+
+
+.bigbox {
+  height: 200px;
+  width: 300px;
+  background-color: #222;
+}
+
+h2 {
+  font-size: 16px;
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.progress-bar {
+  height: 20px;
+  width: 220px;
+  background-color: #423f3f;
+  margin: 42px;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.percent {
+  margin-left: 130px;
+} 
+
+.progress {
+  height: 100%;
+  width: 0%;
+  background-color: white;
+}
